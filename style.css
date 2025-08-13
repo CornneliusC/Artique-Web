@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.menu-icon {
+  font-size: 1.4em;
+  cursor: pointer;
+}
+.profile-pic {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin: 0 15px;
+}
+.navbar nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.navbar nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+.navbar nav a.active, .navbar nav a:hover {
+  background: #ddd;
+  border-radius: 20px;
+}
+
+/* Brand Title */
+.brand {
+  text-align: center;
+  margin: 20px 0 5px;
+  font-size: 1.4em;
+}
+.brand span {
+  display: block;
+  font-weight: bold;
+  font-size: 1.6em;
+}
+
+/* Gallery Layout */
+.gallery {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px auto;
+}
+
+.side-img {
+  width: 275px;
+  height: 500px;
+  border-radius: 20px; /* ubah jadi 0 kalau mau sudut lurus */
+  object-fit: cover; /* pastikan gambar rapi */
+}
+
+.main-gallery {
+  display: flex;
+  gap: 30px;
+}
+
+.main-gallery img {
+  width: 150px;
+  height: 225px;
+  border-radius: 20px; /* ubah jadi 0 kalau mau kotak */
+  object-fit: cover; /* biar gambar nggak gepeng */
+}
+
+/* Aturan tambahan khusus gambar tengah */
+
+/* Semua gambar di tengah */
+.main-gallery img {
+  
+}
+
+/* Kalau mau khusus gambar pertama di tengah */
+.main-gallery img:nth-child(1) {
+  width: 275px;
+  height: 400px;
+}
+
+/* Kalau mau khusus gambar kedua di tengah */
+.main-gallery img:nth-child(2) {
+  width: 275px;
+  height: 500px;
+}
+
+/* Kalau mau khusus gambar ketiga di tengah */
+.main-gallery img:nth-child(3) {
+  width: 275px;
+  height: 400px;
+}
+
+.gallery {
+  display: flex;
+  align-items: center; /* pusatkan vertikal */
+  justify-content: center;
+}
+
+.main-gallery {
+  display: flex;
+  align-items: center; /* ini yang bikin gambar tengah rata vertikal */
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.about-label {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.2em;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .gallery {
+    flex-direction: column;
+  }
+  .main-gallery {
+    flex-direction: column;
+  }
+}
+
+/* Styling untuk halaman MORE */
+.more-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.more-page h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.more-page p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Optional: dekorasi background ringan */
+.more-page {
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
